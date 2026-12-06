@@ -26,7 +26,7 @@ A simple Python CLI chatbot powered by the NVIDIA NIM Chat Completions API, with
 2. Create a `.env` file in the project root:
 
    ```env
-   NVIDIA_API_KEY=your_api_key_here
+   API_KEY=your_api_key_here
    INVOKE_URL=https://integrate.api.nvidia.com/v1/chat/completions
    ```
 
